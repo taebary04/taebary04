@@ -1,4 +1,4 @@
-## Hi there 👋
+## 대학교 재학중인 서태현 입니다. 👋
 
 <!--
 **taebary04/taebary04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
